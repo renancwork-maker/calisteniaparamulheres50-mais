@@ -3,10 +3,13 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Calistenia para Mulheres | Conheça o programa</title>
+<title>Desafio Pilates 50+ | Conheça o programa</title>
 <link rel="preconnect" href="https://cdn.utmify.com.br" crossorigin>
 <!-- UTMIFY COMPRA: pixel Google prioritário, sem bloquear o parser -->
+<script>window.googlePixelId = "6b04e6ff7683b7cdd5a28c87";</script>
+<script src="https://cdn.utmify.com.br/scripts/pixel/pixel-google.js" async fetchpriority="high"></script>
 <!-- SCRIPTS UTM: parâmetros originais preservados -->
+<script src="https://cdn.utmify.com.br/scripts/utms/latest.js" async fetchpriority="low" data-utmify-prevent-xcod-sck data-utmify-prevent-subids></script>
 
 <style>
 *{
@@ -104,18 +107,18 @@ body{
 <div class="container">
 
     <div class="badge">
-        Calistenia para Mulheres
+        Desafio Pilates 50+
     </div>
 
     <h1 class="headline">
-        CONTINUE AGORA
+        Pilates em casa: 7 dias de movimento
     </h1>
 
     <p class="subheadline">
-        Conheça a calistenia 50+, exercícios práticos planejados para cada fase.
+        Conheça o programa de aulas de Pilates em casa para mulheres acima dos 50 anos, com exercícios guiados para praticar no seu ritmo.
     </p>
 
-    <a href="https://bio.laystrancoso.com/" class="cta-button" id="continuar">
+    <a href="./pagina/" class="cta-button" id="continuar">
         CONHECER O PROGRAMA
     </a>
 
@@ -131,7 +134,7 @@ body{
     if (!button || !window.location.search) return;
     var url = new URL(button.getAttribute('href'), window.location.href);
     url.search = window.location.search;
-    button.setAttribute('href', url.href);
+    button.setAttribute('href', url.pathname + url.search + url.hash);
 })();
 </script>
 </body>
